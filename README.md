@@ -1,5 +1,9 @@
 # One Line: The Fridge at Midnight
 
+[![make.fun bounty](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/c/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/Richkys1/fridge-at-midnight-line/rank.svg)](https://make.fun/c/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/Richkys1/fridge-at-midnight-line/reward.svg)](https://make.fun/c/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+
 Entry for [One Line: The Fridge at Midnight](https://make.fun/c/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03) on make.fun.
 
 The line:
